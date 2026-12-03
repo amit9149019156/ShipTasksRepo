@@ -1,0 +1,7569 @@
+{
+  "rapid-router-00": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-13": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-26": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-39": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-52": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-65": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-78": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-91": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-07": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-20": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-33": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-46": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-59": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-72": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-85": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-01": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-14": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-27": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-40": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-53": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-66": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-79": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-92": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-08": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-21": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-34": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-47": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-60": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-73": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-86": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-02": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-15": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-28": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-41": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-54": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-67": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-80": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-93": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-09": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-22": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-35": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-48": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-61": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-74": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-87": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-03": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-16": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-29": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-42": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-55": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-68": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-81": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-94": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-10": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-23": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-36": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-49": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-62": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-75": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-88": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-04": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-17": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-30": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-43": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-56": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-69": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-82": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-95": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-11": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-24": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-37": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-50": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-63": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-76": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-89": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-05": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-18": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-31": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-44": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-57": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-70": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-83": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-96": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-12": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-25": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-38": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-51": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-64": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-77": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-90": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-06": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-19": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-32": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-45": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-58": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-71": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-84": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-00": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-13": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-26": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-39": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-52": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-65": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-78": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-91": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-07": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-20": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-33": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-46": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-59": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-72": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-85": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-01": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-14": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-27": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-40": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-53": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-66": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-79": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-92": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-08": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-21": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-34": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-47": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-60": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-73": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-86": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-02": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-15": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-28": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-41": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-54": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-67": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-80": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-93": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-09": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-22": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-35": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-48": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-61": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-74": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-87": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-03": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-16": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-29": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-42": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-55": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-68": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-81": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-94": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-10": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-23": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-36": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-49": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-62": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-75": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-88": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-04": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-17": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-30": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-43": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-56": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-69": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-82": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-95": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-11": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-24": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-37": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-50": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-63": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-76": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-89": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-05": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-18": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-31": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-44": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-57": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-70": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-83": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-96": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-12": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-25": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-38": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-51": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-64": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-77": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-90": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-06": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-19": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-32": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-45": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-58": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-71": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-84": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-00": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-13": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-26": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-39": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-52": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-65": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-78": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-91": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-07": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-20": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-33": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-46": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-59": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-72": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-85": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-01": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-14": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-27": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-40": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-53": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-66": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-79": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-92": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-08": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-21": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-34": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-47": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-60": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-73": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-86": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-02": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-15": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-28": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-41": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-54": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-67": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-80": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-93": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-09": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-22": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-35": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-48": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-61": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-74": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-87": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-03": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-16": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-29": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-42": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-55": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-68": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-81": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-94": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-10": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-23": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-36": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-49": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-62": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-75": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-88": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-04": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-17": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-30": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-43": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-56": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-69": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-82": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-95": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-11": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-24": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-37": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-50": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-63": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-76": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-89": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-05": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-18": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-31": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-44": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-57": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-70": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-83": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-96": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-12": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-25": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-38": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-51": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-64": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-77": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-90": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-06": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-19": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-32": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-45": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-58": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-71": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-84": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-00": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-13": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-26": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-39": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-52": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-65": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-78": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-91": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-07": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-20": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-33": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-46": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-59": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-72": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-85": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-01": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-14": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-27": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-40": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-53": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-66": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-79": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-92": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-08": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-21": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-34": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-47": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-60": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-73": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-86": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-02": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-15": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-28": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-41": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-54": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-67": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-80": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-93": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-09": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-22": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-35": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-48": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-61": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-74": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-87": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-03": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-16": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-29": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-42": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-55": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-68": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-81": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-94": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-10": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-23": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-36": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-49": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-62": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-75": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-88": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-04": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-17": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-30": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-43": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-56": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-69": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-82": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-95": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-11": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-24": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-37": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-50": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-63": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-76": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-89": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-05": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-18": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-31": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-44": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-57": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-70": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-83": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-96": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-12": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-25": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-38": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-51": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-64": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-77": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-90": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-06": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-19": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-32": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-45": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-58": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-71": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-84": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-00": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-13": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-26": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-39": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-52": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-65": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-78": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-91": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-07": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-20": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-33": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-46": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-59": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-72": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-85": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-01": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-14": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-27": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-40": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-53": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-66": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-79": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-92": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-08": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-21": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-34": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-47": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-60": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-73": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-86": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-02": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-15": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-28": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-41": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-54": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-67": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-80": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-93": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-09": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-22": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-35": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-48": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-61": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-74": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-87": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-03": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-16": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-29": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-42": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-55": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-68": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-81": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-94": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-10": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-23": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-36": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-49": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-62": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-75": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-88": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-04": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-17": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-30": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-43": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-56": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-69": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-82": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-95": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-11": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-24": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-37": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-50": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-63": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-76": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-89": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-05": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-18": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-31": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-44": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-57": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-70": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-83": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-96": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-12": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-25": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-38": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-51": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-64": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-77": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-90": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-06": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-19": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-32": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-45": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-58": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-71": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-84": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-00": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-13": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-26": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-39": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-52": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-65": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-78": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-91": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-07": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-20": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-33": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-46": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-59": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-72": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-85": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-01": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-14": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-27": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-40": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-53": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-66": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-79": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-92": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-08": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-21": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-34": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-47": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-60": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-73": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-86": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-02": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-15": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-28": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-41": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-54": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-67": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-80": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-93": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-09": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-22": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-35": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-48": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-61": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-74": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-87": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-03": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-16": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-29": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-42": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-55": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-68": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-81": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-94": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-10": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-23": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-36": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-49": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-62": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-75": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-88": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-04": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-17": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-30": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-43": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-56": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-69": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-82": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-95": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-11": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-24": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-37": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-50": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-63": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-76": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-89": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-05": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-18": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-31": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-44": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-57": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-70": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-83": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-96": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-12": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-25": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-38": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-51": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-64": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-77": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-90": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-06": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-19": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-32": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-45": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-58": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-71": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-84": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-00": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-13": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-26": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-39": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-52": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-65": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-78": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-91": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-07": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-20": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-33": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-46": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-59": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-72": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-85": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-01": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-14": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-27": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-40": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-53": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-66": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-79": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-92": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-08": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-21": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-34": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-47": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-60": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-73": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-86": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-02": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-15": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-28": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-41": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-54": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-67": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-80": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-93": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-09": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-22": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-35": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-48": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-61": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-74": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-87": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-03": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-16": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-29": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-42": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-55": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-68": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-81": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-94": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-10": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-23": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-36": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-49": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-62": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-75": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-88": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-04": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-17": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-30": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-43": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-56": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-69": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-82": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-95": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-11": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-24": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-37": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-50": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-63": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-76": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-89": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-05": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-18": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-31": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-44": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-57": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-70": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-83": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-96": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-12": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-25": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-38": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-51": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-64": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-77": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-90": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-06": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-19": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-32": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-45": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-58": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-71": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-84": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-00": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-13": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-26": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-39": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-52": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-65": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-78": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-91": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-07": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-20": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-33": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-46": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-59": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-72": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-85": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-01": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-14": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-27": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-40": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-53": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-66": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-79": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-92": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-08": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-21": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-34": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-47": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-60": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-73": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-86": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-02": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-15": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-28": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-41": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-54": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-67": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-80": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-93": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-09": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-22": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-35": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-48": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-61": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-74": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-87": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-03": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-16": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-29": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-42": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-55": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-68": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-81": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-94": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-10": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-23": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-36": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-49": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-62": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-75": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-88": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-04": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-17": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-30": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-43": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-56": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-69": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-82": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-95": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-11": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-24": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-37": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-50": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-63": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-76": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-89": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-05": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-18": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-31": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-44": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-57": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-70": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-83": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-96": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-12": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-25": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-38": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-51": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-64": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-77": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-90": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-06": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-19": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-32": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-45": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-58": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-71": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-84": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-00": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-13": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-26": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-39": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-52": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-65": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-78": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-91": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-07": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-20": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-33": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-46": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-59": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-72": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-85": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-01": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-14": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-27": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "polar-signal-40": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-53": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-66": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-79": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-92": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-08": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-21": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-34": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-47": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-60": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-73": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-86": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-02": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-15": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-28": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-41": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-54": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-67": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-80": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-93": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-09": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-22": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-35": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-48": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-61": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-74": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-87": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-03": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-16": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-29": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-42": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-55": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-68": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-81": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-94": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-10": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-23": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-36": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-49": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-62": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-75": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-88": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-04": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-17": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-30": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-43": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-56": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-69": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-82": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-95": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-11": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-24": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-37": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-50": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-63": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-76": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-89": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-05": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-18": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-31": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-44": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-57": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-70": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-83": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "green-matrix-96": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-12": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-25": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-38": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-51": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-64": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-77": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-90": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-06": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-19": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-32": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-45": {
+    "files": [
+      "impl/dev-notes.txt"
+    ],
+    "entrypoint_defined": false
+  },
+  "rapid-router-58": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-71": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "north-gateway-84": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-00": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-13": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-26": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-39": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-52": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-65": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-78": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-91": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "modular-monitor-07": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-20": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-33": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-46": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-59": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-72": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-85": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-01": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-14": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-27": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-40": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-53": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-66": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-79": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-92": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-08": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-21": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-34": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-47": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-60": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-73": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-86": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-02": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-15": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "bright-garden-28": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-41": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-54": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "hollow-prism-67": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-80": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-93": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-09": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-22": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-35": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-48": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-61": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-74": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "rural-bridge-87": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-03": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-16": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "fuzzy-inspector-29": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-42": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-55": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "brisk-courier-68": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-81": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-94": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "crisp-beacon-10": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-23": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-36": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "plain-archive-49": {
+    "files": [],
+    "entrypoint_defined": false
+  },
+  "rapid-router-62": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "quiet-stream-75": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "north-gateway-88": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "amber-harvester-04": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "silent-parser-17": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "bright-garden-30": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "steady-sentinel-43": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "clever-composer-56": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "hollow-prism-69": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "silver-harbor-82": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "crimson-record-95": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "modular-monitor-11": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "atomic-cluster-24": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "linear-vault-37": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "polar-signal-50": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "solar-planner-63": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "urban-relay-76": {
+    "files": [
+      "impl/CHANGELOG.md",
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "rural-bridge-89": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "green-matrix-05": {
+    "files": [
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "cobalt-workshop-18": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": false
+  },
+  "fuzzy-inspector-31": {
+    "files": [
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "vivid-ledger-44": {
+    "files": [
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "noble-engine-57": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "brisk-courier-70": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  },
+  "lunar-scanner-83": {
+    "files": [
+      "impl/cli.py",
+      "impl/config.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "dusty-outpost-96": {
+    "files": [
+      "impl/io_utils.py",
+      "impl/pipeline.py",
+      "impl/run.py",
+      "impl/schema.json"
+    ],
+    "entrypoint_defined": true
+  },
+  "crisp-beacon-12": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint_defined": false
+  },
+  "lucid-catalog-25": {
+    "files": [
+      "impl/dev-notes.txt",
+      "impl/jobs.yaml",
+      "impl/run.py",
+      "impl/scheduler.py"
+    ],
+    "entrypoint_defined": true
+  },
+  "swift-keeper-38": {
+    "files": [
+      "impl/README.md",
+      "impl/adapter.py",
+      "impl/client.py",
+      "impl/retry.py",
+      "impl/run.py"
+    ],
+    "entrypoint_defined": false
+  },
+  "plain-archive-51": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint_defined": false
+  }
+}

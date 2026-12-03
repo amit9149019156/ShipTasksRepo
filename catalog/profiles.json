@@ -1,0 +1,52 @@
+{
+  "core-cli": {
+    "files": [
+      "impl/run.py",
+      "impl/cli.py",
+      "impl/config.yaml"
+    ],
+    "entrypoint": true
+  },
+  "data-pipeline": {
+    "files": [
+      "impl/pipeline.py",
+      "impl/schema.json",
+      "impl/run.py",
+      "impl/io_utils.py"
+    ],
+    "entrypoint": true
+  },
+  "web-ui": {
+    "files": [
+      "impl/app.js",
+      "impl/index.html",
+      "impl/styles.css"
+    ],
+    "entrypoint": false
+  },
+  "scheduler": {
+    "files": [
+      "impl/scheduler.py",
+      "impl/jobs.yaml",
+      "impl/run.py"
+    ],
+    "entrypoint": true
+  },
+  "integration": {
+    "files": [
+      "impl/client.py",
+      "impl/adapter.py",
+      "impl/run.py",
+      "impl/README.md",
+      "impl/retry.py"
+    ],
+    "entrypoint": true
+  },
+  "reporting": {
+    "files": [
+      "impl/report.py",
+      "impl/template.html"
+    ],
+    "entrypoint": false
+  }
+}
